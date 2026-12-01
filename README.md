@@ -9,17 +9,17 @@
 </p>
 
 
+<div align="center" style="color:#b99e86;">
 
-<div align="center">
+WIPWIWPWIWPWPP WIPPPPPPPPPPPPPPPPPPP
 
-.... ....... WIPWIWPWIWPWPP WIPPPPPPPPPPPPPPPPPPP
-
-<a href="https://szmilka.atabook.org/">ata</a>  ⠀ ⠀𓂃   ⠀⠀<a href="https://szmilkabyi.straw.page/">byi</a>
-
- <a href="https://linktr.ee/szmilka">more!</a>
+<a href="https://szmilka.atabook.org/">ata</a>
+⠀ ⠀𓂃 ⠀⠀
+<a href="https://szmilkabyi.straw.page/">byi</a>
+⠀ ⠀𓂃 ⠀⠀
+<a href="https://linktr.ee/szmilka">more!</a>
 
 </div>
-
 
 <br>
 
