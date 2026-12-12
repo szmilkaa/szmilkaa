@@ -28,7 +28,7 @@
  <a href="https://linktr.ee/szmilka">𝑚𝑜𝑟𝑒</a> .ᐟ 
 </p>
 </div>
-WIPPPPPPPPPPPPP
+
 
 <br>
 
