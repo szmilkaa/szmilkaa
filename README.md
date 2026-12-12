@@ -15,7 +15,7 @@
 </p>
 <div align="center" style="color:#b99e86;">
 <p align="center" dir="auto">
-<math-renderer class="js-inline-math">${\large\textsf{\color{#bea692}𝑃𝑡'𝑠 𝐸𝑤𝑟𝑜𝑛}}$</math-renderer> 
+<math-renderer class="js-inline-math">${\large\textsf{\color{#bea692}𝑃𝑡'𝑠 𝐸𝑤𝑟𝑜𝑛 ◞}}$</math-renderer> 
 </p>
 
 
