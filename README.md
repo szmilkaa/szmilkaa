@@ -11,17 +11,24 @@
 
 <div align="center" style="color:#b99e86;">
 <p align="center" dir="auto">
-<math-renderer class="js-inline-math">${\large\textsf{\color{#bea692} ndndndddddd}}$</math-renderer>
+<math-renderer class="js-inline-math">${\large\textsf{\color{#bea692}𝑀𝑖𝑜 ⠀𓂃 ⠀𝑖𝑠𝑡𝑝 𝟻𝑤𝟼}}$</math-renderer>
 </p>
-WIPWIWPWIWPWPP WIPPPPPPPPPPPPPPPPPPP
+<div align="center" style="color:#b99e86;">
+<p align="center" dir="auto">
+<math-renderer class="js-inline-math">${\large\textsf{\color{#bea692}𝑃𝑡'𝑠 𝐸𝑤𝑟𝑜𝑛}}$</math-renderer> 
+</p>
 
-<a href="https://szmilka.atabook.org/">ata</a>
-⠀ ⠀𓂃 ⠀⠀
-<a href="https://szmilkabyi.straw.page/">byi</a>
-⠀ ⠀𓂃 ⠀⠀
-<a href="https://linktr.ee/szmilka">more!</a>
 
+<p align="center" dir="auto">
+<math-renderer class="js-inline-math">${\large\textsf{\color{#bea692} ◡  }}$</math-renderer>
+<a href="https://szmilka.atabook.org/" rel="nofollow">𝑎𝑡𝑎</a> ⠀ ⠀ ݁˖ ⠀⠀
+<a href="https://szmilkabyi.straw.page/" rel="nofollow">𝑏𝑦𝑖</a>
+<math-renderer class="js-inline-math">${\large\textsf{\color{#bea692} ◡  }}$</math-renderer>
+
+ <a href="https://linktr.ee/szmilka">𝑚𝑜𝑟𝑒</a> .ᐟ 
+</p>
 </div>
+WIPPPPPPPPPPPPP
 
 <br>
 
