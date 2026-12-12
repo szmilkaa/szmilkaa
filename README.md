@@ -11,7 +11,7 @@
 
 <div align="center" style="color:#b99e86;">
 <p align="center" dir="auto">
-<math-renderer class="js-inline-math">${\large\textsf{\color{#AE5742} ndndndddddd}}$</math-renderer>
+<math-renderer class="js-inline-math">${\large\textsf{\color{#bea692} ndndndddddd}}$</math-renderer>
 </p>
 WIPWIWPWIWPWPP WIPPPPPPPPPPPPPPPPPPP
 
