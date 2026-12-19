@@ -22,7 +22,7 @@
 <p align="center" dir="auto">
 <math-renderer class="js-inline-math">${\large\textsf{\color{#bea692} ◡  }}$</math-renderer>
 <a href="https://szmilka.atabook.org/" rel="nofollow">𝑎𝑡𝑎</a> ⠀ ⠀ ݁˖ ⠀⠀
-<a href="https://szmilkabyi.straw.page/" rel="nofollow">𝑏𝑦𝑖 + 𝑑𝑟𝑎𝑤</a>
+<a href="https://szmilkabyi.straw.page/" rel="nofollow">𝑏𝑦𝑖 </a>
 <math-renderer class="js-inline-math">${\large\textsf{\color{#bea692} ◡  }}$</math-renderer>
 
  <a href="https://linktr.ee/szmilka">𝑚𝑜𝑟𝑒</a> .ᐟ 
